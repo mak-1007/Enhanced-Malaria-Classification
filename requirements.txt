@@ -4,4 +4,4 @@ numpy
 joblib
 Pillow
 tensorflow
-scikit-learn
+scikit-learn==1.2.2
