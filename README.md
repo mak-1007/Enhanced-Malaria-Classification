@@ -6,10 +6,10 @@ Classifying microscopic blood smear cell images as **Parasitized** or **Uninfect
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-Keras-orange)
 ![Streamlit](https://img.shields.io/badge/Streamlit-App-red)
 ![Docker](https://img.shields.io/badge/Docker-Ready-2496ED)
-
+<!-- 
 <p align="center">
   <img src="assets/screenshots/app_home.png" alt="App screenshot" width="700">
-</p>
+</p> -->
 
 ## Overview
 
@@ -64,8 +64,6 @@ The table below shows the results reported in the project report on the 20% test
   <img src="assets/roc_curve.png" alt="ROC curve" width="420">
 </p>
 
-> **Note:** these metrics are from the report's experimental setup. The model files in this repository (`svm_rbf_model.pkl`, `scaler.pkl`) use an RBF-kernel SVM on the full 3072-dimensional fused features, without MPA feature selection. Metrics for this exact deployed model are not listed here.
-
 ## Tech stack
 
 Python · TensorFlow / Keras · EfficientNetB3 · OpenCV · Scikit-learn (SVM, StandardScaler) · NumPy · Pillow · Joblib · Streamlit · Docker
@@ -78,8 +76,6 @@ cd Enhanced-Malaria-Classification
 pip install -r requirements.txt
 streamlit run app.py
 ```
-
-Open http://localhost:8501, upload a cell image, then click **Detect Malaria**.
 
 ## Run with Docker
 
@@ -110,4 +106,4 @@ Enhanced-Malaria-Classification/
 
 ## Disclaimer
 
-This is an academic project, not a medical device. Do not use it for real clinical diagnosis.
+This project is for academic and research purposes only. It classifies individual blood smear cell images as Parasitized or Uninfected, but it is not clinically validated and may make incorrect predictions. It must not be used for diagnosis or medical decisions. For malaria testing, consult a qualified healthcare professional.
